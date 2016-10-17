@@ -3,7 +3,7 @@ We reset the application so we can run a new "campaign" each year – this will 
 The application can be reset using the following Artisan command:
 
 ```sh
-php artisan reset:app
+php artisan votingapp:reset
 ```
 
 Happy resetting! 💥 
